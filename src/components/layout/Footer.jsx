@@ -93,28 +93,25 @@ function Footer() {
           </div>
 
           {/* Contact Information */}
-          <div>
-            <h3 className="mb-5 font-semibold text-white">
-              Contact Us
-            </h3>
+<div>
+  <h3 className="mb-5 font-semibold text-white">
+    Contact Us
+  </h3>
 
-            <ul className="space-y-4 text-sm">
-              <li className="flex items-start gap-3">
-                <Mail size={18} className="mt-0.5 shrink-0 text-teal-400" />
-                <span>support@medicinefinder.example</span>
-              </li>
+  <ul className="space-y-4 text-sm">
+    <li className="flex items-start gap-3">
+      <Mail size={18} className="mt-0.5 shrink-0 text-teal-400" />
+      <Link to="/contact" className="hover:text-teal-400">
+        Send us a message
+      </Link>
+    </li>
 
-              <li className="flex items-start gap-3">
-                <MapPin size={18} className="mt-0.5 shrink-0 text-teal-400" />
-                <span>Find pharmacies in your local area</span>
-              </li>
-
-              <li className="flex items-start gap-3">
-                <Phone size={18} className="mt-0.5 shrink-0 text-teal-400" />
-                <span>Customer support coming soon</span>
-              </li>
-            </ul>
-          </div>
+    <li className="flex items-start gap-3">
+      <MapPin size={18} className="mt-0.5 shrink-0 text-teal-400" />
+      <span>Dehradun, Uttarakhand, India</span>
+    </li>
+  </ul>
+</div>
 
         </div>
 

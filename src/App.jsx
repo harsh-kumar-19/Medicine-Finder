@@ -7,6 +7,9 @@ import { AdminProvider } from './features/admin/context/AdminContext'
 
 import PublicLayout from './components/layout/PublicLayout'
 
+import AboutPage from './features/home/pages/AboutPage'
+import ContactPage from './features/home/pages/ContactPage'
+
 import HomePage from './features/home/pages/HomePage'
 import SearchResultsPage from './features/medicines/pages/SearchResultsPage'
 import MedicineDetailsPage from './features/medicines/pages/MedicineDetailsPage'
@@ -72,9 +75,8 @@ function AppRoutes() {
         <Route path="/medicines/:medicineId" element={<MedicineDetailsPage />} />
         <Route path="/pharmacies/:pharmacyId" element={<PharmacyDetailsPage />} />
         <Route path="/search" element={<LegacySearchRedirect />} />
-        <Route path="/about" element={<ComingSoonPage title="About Us" />} />
-        <Route path="/contact" element={<ComingSoonPage title="Contact Us" />} />
-      </Route>
+<Route path="/about" element={<AboutPage />} />
+<Route path="/contact" element={<ContactPage />} />      </Route>
 
       <Route element={<ProtectedRoute />}>
         <Route element={<RoleBasedRoute allowedRoles={['customer']} />}>
